@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Диспетчер Пятерочка - Автоматизация комментариев</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Диспетчер Пятерочка</h1>
+            <p>Система автоматизации заполнения комментариев</p>
+        </header>
+        
+        <main>
+            <section class="comment-generator">
+                <h2>Генератор комментариев</h2>
+                
+                <div class="input-group">
+                    <label for="category">Категория проблемы:</label>
+                    <select id="category">
+                        <option value="">Выберите категорию</option>
+                        <option value="товар">Товар</option>
+                        <option value="доставка">Доставка</option>
+                        <option value="оборудование">Оборудование</option>
+                        <option value="персонал">Персонал</option>
+                        <option value="клиент">Клиент</option>
+                        <option value="инвентаризация">Инвентаризация</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="subcategory">Подкатегория:</label>
+                    <select id="subcategory">
+                        <option value="">Сначала выберите категорию</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="priority">Приоритет:</label>
+                    <select id="priority">
+                        <option value="низкий">Низкий</option>
+                        <option value="средний">Средний</option>
+                        <option value="высокий">Высокий</option>
+                        <option value="срочный">Срочный</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="custom-comment">Дополнительные детали:</label>
+                    <textarea id="custom-comment" placeholder="Введите дополнительную информацию..."></textarea>
+                </div>
+                
+                <button id="generate-btn">Сгенерировать комментарий</button>
+                
+                <div class="result-section">
+                    <label for="generated-comment">Сгенерированный комментарий:</label>
+                    <textarea id="generated-comment" readonly></textarea>
+                    <button id="copy-btn">Копировать комментарий</button>
+                </div>
+            </section>
+            
+            <section class="history-section">
+                <h2>История комментариев</h2>
+                <div id="history-list">
+                    <!-- History will be populated here -->
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Система диспетчеризации Пятерочка &copy; 2025</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
